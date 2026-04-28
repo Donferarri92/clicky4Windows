@@ -41,7 +41,7 @@ Runs as a single `.exe` — no server, no cloud STT, no subscription. Just confi
 
 ```bash
 # Clone
-git clone https://github.com/Akash-Kuberha/clicky4Windows.git
+git clone [https://github.com/Donferarri92/clicky4Windows]
 cd clicky4Windows
 
 # Build
