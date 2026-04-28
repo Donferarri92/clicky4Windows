@@ -4,6 +4,8 @@ A lightweight desktop AI companion that lives in your system tray. Hold **Ctrl+A
 
 Runs as a single `.exe` — no server, no cloud STT, no subscription. Just configure your AWS Bedrock key and go.
 
+**Created by [DonFerarri](https://github.com/Donferarri92)**
+
 ![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet)
 ![WPF](https://img.shields.io/badge/WPF-Windows-0078D4?logo=windows)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -41,7 +43,7 @@ Runs as a single `.exe` — no server, no cloud STT, no subscription. Just confi
 
 ```bash
 # Clone
-git clone https://github.com/Akash-Kuberha/clicky4Windows.git
+git clone https://github.com/Donferarri92/clicky4Windows.git
 cd clicky4Windows
 
 # Build
@@ -137,4 +139,4 @@ Ctrl+Alt held ──→ NAudio mic capture ──→ Release ──→ Whisper.n
 
 ## License
 
-MIT
+MIT — Copyright (c) 2026 [DonFerarri](https://github.com/Donferarri92)
